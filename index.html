@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jorge Sánchez Nava | Strategic Finance & Automation</title>
+<meta name="description" content="Liderazgo financiero y automatización de procesos con IA y Python.">
+<style>
+:root{--navy:#041b3a;--navy2:#102f5c;--gold:#e99b22;--goldtxt:#9c650c;--ink:#071d3e;--muted:#52627a;--soft:#edf2fa;--line:#dbe2eb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}
+.grid-bg{background-color:#fff;background-image:linear-gradient(to right,rgba(16,47,92,.06) 1px,transparent 1px),linear-gradient(to bottom,rgba(16,47,92,.06) 1px,transparent 1px);background-size:32px 32px}
+.grid-alt{background-color:#f1f4f8;background-image:linear-gradient(to right,rgba(16,47,92,.05) 1px,transparent 1px),linear-gradient(to bottom,rgba(16,47,92,.05) 1px,transparent 1px);background-size:32px 32px}
+.grid-navy{background-color:var(--navy);background-image:linear-gradient(to right,rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.05) 1px,transparent 1px);background-size:32px 32px;color:#fff}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.bar{max-width:1080px;margin:auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:34px;height:34px;background:#fff;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.mark img{width:150%;height:auto;object-fit:cover;object-position:left center}
+.brand b{font-size:14px;letter-spacing:.08em;display:block}
+.brand small{font-size:10px;letter-spacing:.17em;color:#f2ac3a}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{font-size:12px;text-decoration:none;color:#cfd9e8;letter-spacing:.04em}
+nav a:hover{color:#fff}
+.lang button{border:1px solid #71819b;background:transparent;color:#fff;padding:6px 11px;font-size:12px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+section{padding:clamp(56px,9vw,96px) 24px}
+.wrap{max-width:1080px;margin:auto}
+.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--goldtxt);margin:0 0 18px}
+.grid-navy .eyebrow{color:#f2ac3a}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.06;letter-spacing:-.035em;margin:0 0 22px;font-weight:600;max-width:720px}
+h2{font-size:clamp(28px,4.2vw,42px);line-height:1.12;letter-spacing:-.03em;margin:0 0 18px;font-weight:600;max-width:720px}
+h3{font-size:17px;margin:0 0 8px}
+p.lead{font-size:17px;color:var(--muted);max-width:620px;margin:0 0 24px}
+.grid-navy p.lead{color:#c5d2e6}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{background:var(--soft);color:#123e7a;border-left:3px solid var(--gold);padding:9px 12px;font-size:12px}
+.hero{position:relative;overflow:hidden}
+.hero svg{position:absolute;right:24px;bottom:0;width:min(380px,42vw);opacity:.9}
+.hero .wrap{position:relative;z-index:1}
+.stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.stats div b{display:block;font-size:30px;letter-spacing:-.02em;color:var(--navy2)}
+.stats div span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border-top:1px solid var(--line)}
+.cols article{padding:24px 24px 8px 0;border-right:1px solid var(--line);padding-left:24px}
+.cols article:first-child{padding-left:0}
+.cols article:last-child{border-right:0}
+.cols p{color:var(--muted);font-size:15px;margin:0 0 16px}
+.grid-navy .cols,.grid-navy .cols article{border-color:rgba(255,255,255,.18)}
+.grid-navy .cols p{color:#c5d2e6}
+.num{font-size:12px;color:var(--gold);letter-spacing:.15em;font-weight:700;display:block;margin-bottom:8px}
+.note{font-size:12px;color:#9fb2cc;margin-top:22px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.case-chart{border:1px solid var(--line);background:#fff;padding:26px}
+.case-chart .row{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.case-chart .lbl{width:84px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.case-chart .track{flex:1;background:#eef2f8;height:34px}
+.case-chart .fill{height:100%;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;color:#fff;font-weight:700;font-size:14px;transition:width 1.1s ease}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:15px}
+.facts li b{color:var(--ink)}
+.contact-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.contact-links a{border:1px solid var(--gold);padding:12px 18px;text-decoration:none;font-size:15px}
+.contact-links a.primary{background:var(--gold);color:var(--ink);font-weight:700}
+footer{background:#02122a;color:#8fa2bf;font-size:12px;padding:22px 24px;text-align:center}
+@media(max-width:780px){.cols,.split{grid-template-columns:1fr}.cols article{border-right:0;border-bottom:1px solid var(--line);padding-left:0}.split{gap:32px}.hero svg{opacity:.25}nav{display:none}}
+@media(prefers-reduced-motion:reduce){.case-chart .fill{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#inicio">
+      <span class="mark"><img src="https://cdn.abacus.ai/images/df11747a-f94a-4125-b0fe-459fbf07408a.png" alt="Logo JSN"></span>
+      <span><b>JORGE SÁNCHEZ NAVA</b><small>STRATEGIC FINANCE &amp; AUTOMATION</small></span>
+    </a>
+    <nav>
+      <a href="#propuesta" data-es="Propuesta" data-en="Proposal">Propuesta</a>
+      <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
+      <a href="#automatizacion" data-es="Automatización" data-en="Automation">Automatización</a>
+      <a href="#caso" data-es="Caso" data-en="Case">Caso</a>
+      <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
+    </nav>
+    <div class="lang">
+      <button id="b-es" aria-pressed="true" onclick="setLang('es')">ES</button>
+      <button id="b-en" aria-pressed="false" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<section id="inicio" class="hero grid-bg">
+  <svg viewBox="0 0 380 300" aria-hidden="true">
+    <rect x="20" y="190" width="48" height="110" fill="#102f5c" opacity=".25"/>
+    <rect x="90" y="150" width="48" height="150" fill="#102f5c" opacity=".4"/>
+    <rect x="160" y="110" width="48" height="190" fill="#102f5c" opacity=".6"/>
+    <rect x="230" y="60" width="48" height="240" fill="#102f5c" opacity=".85"/>
+    <path d="M20 170 L110 120 L180 90 L300 20" stroke="#e99b22" stroke-width="6" fill="none"/>
+    <path d="M300 20 L276 22 M300 20 L296 44" stroke="#e99b22" stroke-width="6" fill="none"/>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow" data-es="Finanzas + Tecnología" data-en="Finance + Technology">Finanzas + Tecnología</p>
+    <h1 data-es="Liderazgo financiero y automatización de procesos." data-en="Financial leadership and process automation.">Liderazgo financiero y automatización de procesos.</h1>
+    <p class="lead" data-es="Combino 17 años de experiencia financiera con automatización mediante IA y Python para apoyar decisiones de negocio en empresas grandes, multinacionales y medianas." data-en="I combine 17 years of financial experience with AI and Python automation to support business decisions in large, multinational and mid-sized companies.">Combino 17 años de experiencia financiera con automatización mediante IA y Python para apoyar decisiones de negocio en empresas grandes, multinacionales y medianas.</p>
+    <div class="tags">
+      <span data-es="Planeación financiera" data-en="Financial planning">Planeación financiera</span>
+      <span>IA + Python</span>
+      <span data-es="Ejecución práctica" data-en="Practical execution">Ejecución práctica</span>
+    </div>
+    <div class="stats">
+      <div><b>17</b><span data-es="Años de experiencia" data-en="Years of experience">Años de experiencia</span></div>
+      <div><b data-es="3 sectores" data-en="3 sectors">3 sectores</b><span data-es="Lujo · Consumo masivo · Fintech" data-en="Luxury · FMCG · Fintech">Lujo · Consumo masivo · Fintech</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="propuesta" class="grid-alt">
+  <div class="wrap">
+    <p class="eyebrow" data-es="01 / Propuesta" data-en="01 / Proposal">01 / Propuesta</p>
+    <h2 data-es="Tu información financiera, conectada con el negocio." data-en="Your financial information, connected to the business.">Tu información financiera, conectada con el negocio.</h2>
+    <p class="lead" data-es="Apoyo a las empresas a entender su desempeño, planear escenarios y convertir prioridades financieras en acciones prácticas." data-en="I help companies understand their performance, plan scenarios and turn financial priorities into practical actions.">Apoyo a las empresas a entender su desempeño, planear escenarios y convertir prioridades financieras en acciones prácticas.</p>
+    <div class="tags">
+      <span data-es="Visibilidad" data-en="Visibility">Visibilidad</span>
+      <span data-es="Análisis" data-en="Analysis">Análisis</span>
+      <span data-es="Ejecución" data-en="Execution">Ejecución</span>
+    </div>
+  </div>
+</section>
+
+<section id="servicios" class="grid-bg">
+  <div class="wrap">
+    <p class="eyebrow" data-es="02 / Servicios" data-en="02 / Services">02 / Servicios</p>
+    <h2 data-es="Finanzas con enfoque en las decisiones." data-en="Finance focused on decisions.">Finanzas con enfoque en las decisiones.</h2>
+    <div class="cols">
+      <article>
+        <span class="num">A</span>
+        <h3 data-es="Planeación y liquidez" data-en="Planning and liquidity">Planeación y liquidez</h3>
+        <p data-es="Proyecciones de efectivo y modelos de escenarios para dar mayor visibilidad a las decisiones." data-en="Cash projections and scenario models to give decisions greater visibility.">Proyecciones de efectivo y modelos de escenarios para dar mayor visibilidad a las decisiones.</p>
+      </article>
+      <article>
+        <span class="num">B</span>
+        <h3 data-es="Cierre y control" data-en="Close and control">Cierre y control</h3>
+        <p data-es="Mejora de procesos de cierre, reportes y control financiero en estructuras con varias entidades." data-en="Improvement of close processes, reporting and financial control in multi-entity structures.">Mejora de procesos de cierre, reportes y control financiero en estructuras con varias entidades.</p>
+      </article>
+      <article>
+        <span class="num">C</span>
+        <h3 data-es="Transformación operativa" data-en="Operational transformation">Transformación operativa</h3>
+        <p data-es="Rediseño de procesos financieros y operativos para trabajar con más claridad y menos carga manual." data-en="Redesign of financial and operational processes to work with more clarity and less manual effort.">Rediseño de procesos financieros y operativos para trabajar con más claridad y menos carga manual.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="automatizacion" class="grid-navy">
+  <div class="wrap">
+    <p class="eyebrow" data-es="03 / Automatización con IA y Python" data-en="03 / Automation with AI and Python">03 / Automatización con IA y Python</p>
+    <h2 data-es="Menos trabajo manual. Más tiempo para analizar." data-en="Less manual work. More time to analyze.">Menos trabajo manual. Más tiempo para analizar.</h2>
+    <p class="lead" data-es="Diseño automatizaciones de procesos financieros y operativos con IA y Python, adaptadas a la forma de trabajar de cada empresa." data-en="I design automations for financial and operational processes with AI and Python, adapted to how each company works.">Diseño automatizaciones de procesos financieros y operativos con IA y Python, adaptadas a la forma de trabajar de cada empresa.</p>
+    <div class="cols">
+      <article>
+        <span class="num">01</span>
+        <h3 data-es="Validación de datos*" data-en="Data validation*">Validación de datos*</h3>
+        <p data-es="Revisión automática de información antes de que llegue a reportes o cierres." data-en="Automatic review of information before it reaches reports or closings.">Revisión automática de información antes de que llegue a reportes o cierres.</p>
+      </article>
+      <article>
+        <span class="num">02</span>
+        <h3 data-es="Reportes recurrentes*" data-en="Recurring reports*">Reportes recurrentes*</h3>
+        <p data-es="Generación automática de reportes periódicos a partir de las fuentes de la empresa." data-en="Automatic generation of periodic reports from the company's sources.">Generación automática de reportes periódicos a partir de las fuentes de la empresa.</p>
+      </article>
+      <article>
+        <span class="num">03</span>
+        <h3 data-es="Flujos operativos*" data-en="Operational workflows*">Flujos operativos*</h3>
+        <p data-es="Automatización de tareas repetitivas entre áreas para reducir errores y tiempos." data-en="Automation of repetitive tasks across teams to reduce errors and turnaround time.">Automatización de tareas repetitivas entre áreas para reducir errores y tiempos.</p>
+      </article>
+    </div>
+    <p class="note" data-es="* Aplicaciones potenciales a evaluar según las necesidades de cada empresa." data-en="* Potential applications to be evaluated according to each company's needs.">* Aplicaciones potenciales a evaluar según las necesidades de cada empresa.</p>
+  </div>
+</section>
+
+<section id="caso" class="grid-alt">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-es="04 / Caso de estudio" data-en="04 / Case study">04 / Caso de estudio</p>
+      <h2 data-es="Cierre mensual de 15 a 7 días." data-en="Month-end close from 15 to 7 days.">Cierre mensual de 15 a 7 días.</h2>
+      <ul class="facts">
+        <li data-es="<b>Estructura:</b> 20 entidades legales y más de 100 ubicaciones." data-en="<b>Structure:</b> 20 legal entities and 100+ locations."></li>
+        <li data-es="<b>Resultado:</b> el cierre mensual pasó de 15 a 7 días." data-en="<b>Result:</b> the month-end close went from 15 to 7 days."></li>
+      </ul>
+    </div>
+    <div class="case-chart" aria-label="Cierre mensual / Month-end close">
+      <div class="row"><span class="lbl" data-es="Antes" data-en="Before">Antes</span><div class="track"><div class="fill" id="f-before" style="width:100%;background:#8da2c0">15</div></div></div>
+      <div class="row" style="margin-bottom:0"><span class="lbl" data-es="Después" data-en="After">Después</span><div class="track"><div class="fill" id="f-after" style="width:47%;background:var(--gold);color:var(--ink)">7</div></div></div>
+      <p style="font-size:12px;color:var(--muted);margin:16px 0 0" data-es="Días para el cierre mensual" data-en="Days to month-end close">Días para el cierre mensual</p>
+    </div>
+  </div>
+</section>
+
+<section id="colaboracion" class="grid-bg">
+  <div class="wrap">
+    <p class="eyebrow" data-es="05 / Colaboración" data-en="05 / Collaboration">05 / Colaboración</p>
+    <h2 data-es="Un enfoque orientado a las necesidades del negocio." data-en="An approach focused on business needs.">Un enfoque orientado a las necesidades del negocio.</h2>
+    <div class="cols">
+      <article><span class="num">01</span><h3 data-es="Comprender" data-en="Understand">Comprender</h3><p data-es="Revisar prioridades, procesos y necesidades." data-en="Review priorities, processes and needs.">Revisar prioridades, procesos y necesidades.</p></article>
+      <article><span class="num">02</span><h3 data-es="Diseñar" data-en="Design">Diseñar</h3><p data-es="Definir la solución financiera u operativa más práctica." data-en="Define the most practical financial or operational solution.">Definir la solución financiera u operativa más práctica.</p></article>
+      <article><span class="num">03</span><h3 data-es="Implementar" data-en="Implement">Implementar</h3><p data-es="Ejecutar, documentar y transferir el conocimiento al equipo." data-en="Execute, document and transfer knowledge to the team.">Ejecutar, documentar y transferir el conocimiento al equipo.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="grid-navy">
+  <div class="wrap">
+    <p class="eyebrow" data-es="06 / Contacto" data-en="06 / Contact">06 / Contacto</p>
+    <h2 data-es="Conversemos sobre tus prioridades financieras." data-en="Let's talk about your financial priorities.">Conversemos sobre tus prioridades financieras.</h2>
+    <p class="lead" data-es="Jorge Sánchez Nava · Liderazgo financiero y automatización de procesos." data-en="Jorge Sánchez Nava · Financial leadership and process automation.">Jorge Sánchez Nava · Liderazgo financiero y automatización de procesos.</p>
+    <div class="contact-links">
+      <a class="primary" href="tel:+525548777968">5548777968</a>
+      <a href="mailto:sana.jorgealberto@gmail.com">sana.jorgealberto@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<footer>© Jorge Sánchez Nava · Strategic Finance &amp; Automation</footer>
+
+<script>
+function setLang(l){
+  document.documentElement.lang=l;
+  document.querySelectorAll('[data-es]').forEach(function(el){
+    el.innerHTML=el.getAttribute('data-'+l);
+  });
+  document.getElementById('b-es').setAttribute('aria-pressed',String(l==='es'));
+  document.getElementById('b-en').setAttribute('aria-pressed',String(l==='en'));
+}
+(function(){
+  var bar=document.getElementById('f-after');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce||!('IntersectionObserver' in window)){return;}
+  bar.style.width='0';
+  var io=new IntersectionObserver(function(e){
+    if(e[0].isIntersecting){bar.style.width='47%';io.disconnect();}
+  },{threshold:.4});
+  io.observe(bar);
+})();
+</script>
+</body>
+</html>
