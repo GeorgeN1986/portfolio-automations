@@ -1,6 +1,6 @@
 # Jorge Sánchez Nava | Strategic Finance Leadership & Automation
 
-> **Live Presentation / Sitio en línea:** [Abrir portafolio](https://TU-LINK-DE-NETLIFY.netlify.app)
+> **Live Presentation / Sitio en línea:** [Abrir portafolio](jorgesancheznava.netlify.app)
 
 ---
 
